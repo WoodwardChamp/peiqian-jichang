@@ -179,3 +179,7 @@
 
 相关关键词：赔钱机场测速、赔钱机场节点、赔钱机场0.1倍、赔钱机场怎么样、赔钱机场套餐、赔钱机场与赛博云、赔钱机场与星维、大流量机场、低倍率机场、VLESS机场、机场测速2026
 </details>
+
+## 双核优选与低价补位
+
+先按购买约束分流：需要按月灵活使用时，可对照[秒连云套餐与接入说明](https://github.com/WoodwardChamp/miaolianyun-jichang)；更看重高客单线路与相应服务配置时，查看[MESL 套餐与线路说明](https://github.com/WoodwardChamp/46-mesl-jichang)；预算优先、希望以较低首购金额试用时，查看[三毛机场 2.0 套餐说明](https://github.com/WoodwardChamp/sanmao-jichang)。三者是独立服务方案，选择前按各自仓库列出的现行价格、周期、设备与协议限制核对。
